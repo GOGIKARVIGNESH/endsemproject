@@ -1,0 +1,14 @@
+com\example\portfolio\entity\Project.class
+com\example\portfolio\entity\ContactMessage$ContactMessageBuilder.class
+com\example\portfolio\controller\ContactController.class
+com\example\portfolio\entity\ContactMessage.class
+com\example\portfolio\controller\BlogController.class
+com\example\portfolio\controller\ProjectController.class
+com\example\portfolio\entity\BlogPost$BlogPostBuilder.class
+com\example\portfolio\entity\Project$ProjectBuilder.class
+com\example\portfolio\dto\ContactRequest.class
+com\example\portfolio\entity\BlogPost.class
+com\example\portfolio\repo\ProjectRepository.class
+com\example\portfolio\repo\ContactRepository.class
+com\example\portfolio\PortfolioApplication.class
+com\example\portfolio\repo\BlogRepository.class
